@@ -10,7 +10,7 @@ A developer (read: enjəˈnir), designer, writing enthusiast, internet marketer,
 - **Languages:** TypeScript, Go, Rust, C/#/++, Java/Script, Python, PHP
 - **Paradigm:** Procedural, OOP, Functional, Distributed Systems
 - **Database Systems**: PostgreSQL, MongoDB, MySQL
-- **Frameworks & Libraries:** React, Next.js, Laravel, Node.js, FastAPI 
+- **Frameworks & Libraries:** React, Next.js, Laravel, Node.js, FastAPI
 - **Tools & Platforms:** Git/Hub/Lab/ea, Linux/Unix, Docker, K8s, Azure, DigitalOcean, Vercel, Plant/UML, [Figma](https://www.figma.com/@farrelnikoson), Codex
 - **Data Science & AI:** Machine learning concepts, data analysis and understanding. Develop model, deploy and craft apps upon
 
